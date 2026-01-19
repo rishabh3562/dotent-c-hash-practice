@@ -1,0 +1,82 @@
+## =========================
+## .NET / Visual Studio
+## =========================
+
+# Build results
+bin/
+obj/
+out/
+
+# Visual Studio files
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# Dotnet tooling
+.project
+.settings/
+*.dotnet.json
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+
+# Logs
+*.log
+
+# Test results
+TestResults/
+*.trx
+
+# Coverage
+coverage/
+coverage.cobertura.xml
+*.coverage
+*.coveragexml
+
+# OS generated
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment files
+.env
+.env.*
+
+# Secrets (ASP.NET Core)
+secrets.json
+
+# Publish output
+publish/
+
+# Azure
+.azure/
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# JetBrains cache
+.idea/
+
+# Backup files
+*.bak
+*.tmp
+*.old
+
+# SQL Server
+*.mdf
+*.ldf
